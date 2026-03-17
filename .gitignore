@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/PrelimObedoza.aspx
+/PrelimObedoza.aspx.cs
+/PrelimObedoza.aspx.designer.cs
