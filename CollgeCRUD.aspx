@@ -16,7 +16,7 @@
                 <ItemTemplate>
                     <asp:LinkButton ID="lbtnEdit" runat="server" CausesValidation="False" CommandName="Select" Text="Edit" OnClick="lbtnEdit_Click"></asp:LinkButton>
                     &nbsp;<asp:LinkButton ID="lbtnDelete" runat="server" 
-                        CausesValidation="False" CommandName="Delete" Text="Delete
+                        CausesValidation="False" CommandName="Delete" Text="Delete"
                         OnClientClick="return confirm('Are you sure you want to delete this record?')">
                         </asp:LinkButton>
                 </ItemTemplate>
